@@ -1,0 +1,12 @@
+{
+  "skills": {
+    "avoid-ai-writing": {
+      "commit": "d2c789e2d65dc1056cae7644cf421f0ed6d00d10",
+      "computedHash": "7e0a56248aaca67290f3d80415dbda2d5e8a91d542715b075e5ee25e8f79d5c0",
+      "skillPath": "SKILL.md",
+      "source": "conorbronsdon/avoid-ai-writing",
+      "sourceType": "github"
+    }
+  },
+  "version": 2
+}

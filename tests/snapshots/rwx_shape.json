@@ -1,0 +1,263 @@
+{
+  "attack": [
+    {
+      "finding_ids": [
+        "str"
+      ],
+      "id": "str",
+      "kill_chain": "str",
+      "name": "str",
+      "tactic": "str"
+    }
+  ],
+  "diagnostics": {
+    "errors": [],
+    "stage_order": [
+      "str"
+    ],
+    "warnings": []
+  },
+  "file": {
+    "format": "str",
+    "format_label": "str",
+    "name": "str",
+    "path": "str",
+    "size": "int",
+    "suffix": "str"
+  },
+  "findings": [
+    {
+      "detail": "str",
+      "evidence": [
+        "str"
+      ],
+      "id": "str",
+      "kill_chain": "str",
+      "severity": "str",
+      "stage": "str",
+      "techniques": [
+        {
+          "id": "str",
+          "kill_chain": "str",
+          "name": "str",
+          "tactic": "str"
+        }
+      ],
+      "title": "str",
+      "weight": "int"
+    }
+  ],
+  "format_specific": {},
+  "hashes": {
+    "imphash": "str",
+    "md5": "str",
+    "sha1": "str",
+    "sha256": "str"
+  },
+  "headers": {
+    "compile_timestamp": "int",
+    "compile_timestamp_iso": "str",
+    "dll_characteristics": "str",
+    "entrypoint_rva": "int",
+    "entrypoint_va": "int",
+    "file_alignment": "int",
+    "image_base": "int",
+    "is_dll": "bool",
+    "is_driver": "bool",
+    "linker_version": "str",
+    "machine": "str",
+    "machine_hex": "str",
+    "number_of_sections": "int",
+    "rich_header_present": "bool",
+    "section_alignment": "int",
+    "signature_offset": "int",
+    "signature_present": "bool",
+    "signature_size": "int",
+    "size_of_headers": "int",
+    "size_of_image": "int",
+    "subsystem": "str",
+    "subsystem_value": "int",
+    "timestamp_anomalies": []
+  },
+  "imports": {
+    "capabilities": [
+      {
+        "key": "str",
+        "kill_chain": [
+          "null",
+          "str"
+        ],
+        "label": "str",
+        "libraries": [
+          "str"
+        ],
+        "matched": "bool",
+        "matched_apis": [
+          "str"
+        ],
+        "summary": "str",
+        "techniques": [
+          {
+            "id": "str",
+            "kill_chain": "str",
+            "name": "str",
+            "tactic": "str"
+          }
+        ],
+        "weight": "int"
+      }
+    ],
+    "has_imports": "bool",
+    "libraries": [
+      {
+        "functions": [
+          {
+            "name": "str",
+            "ordinal": "null"
+          }
+        ],
+        "name": "str"
+      }
+    ],
+    "total_functions": "int",
+    "total_libraries": "int"
+  },
+  "kill_chain": [
+    {
+      "description": "str",
+      "finding_ids": [
+        "str"
+      ],
+      "findings": [
+        {
+          "id": "str",
+          "severity": "str",
+          "title": "str",
+          "weight": "int"
+        }
+      ],
+      "stage": "str"
+    }
+  ],
+  "packer": {
+    "compiler": {
+      "matches": [
+        {
+          "confidence": "int",
+          "evidence": [
+            "str"
+          ],
+          "label": "str",
+          "name": "str"
+        }
+      ],
+      "rich_header_present": "bool"
+    },
+    "entrypoint_bytes": "str",
+    "matches": []
+  },
+  "schema_version": "str",
+  "scoring": {
+    "band": "str",
+    "band_label": "str",
+    "capped": "bool",
+    "mitigations_applied": [],
+    "note": "str",
+    "raw_score": "int",
+    "reason_count": "int",
+    "reasons": [
+      {
+        "detail": "str",
+        "evidence": [
+          "str"
+        ],
+        "finding_id": "str",
+        "kill_chain": "str",
+        "severity": "str",
+        "stage": "str",
+        "techniques": [
+          {
+            "id": "str",
+            "kill_chain": "str",
+            "name": "str",
+            "tactic": "str"
+          }
+        ],
+        "title": "str",
+        "weight": "int"
+      }
+    ],
+    "score": "int",
+    "thresholds": {
+      "clean_max": "int",
+      "malicious_min": "int",
+      "suspicious_max": "int"
+    },
+    "verdict_line": "str"
+  },
+  "sections": {
+    "count": "int",
+    "entrypoint_rva": "int",
+    "entrypoint_section": "str",
+    "sections": [
+      {
+        "characteristics": "str",
+        "code": "bool",
+        "entropy": "float",
+        "executable": "bool",
+        "flags": "str",
+        "name": "str",
+        "raw_pointer": "int",
+        "raw_size": "int",
+        "raw_virtual_ratio": "float",
+        "readable": "bool",
+        "uninitialized": "bool",
+        "virtual_address": "int",
+        "virtual_size": "int",
+        "writable": "bool"
+      }
+    ]
+  },
+  "strings": {
+    "ascii_count": "int",
+    "counts": {
+      "domains": "int",
+      "ips": "int",
+      "powershell_commands": "int",
+      "registry_keys": "int",
+      "shell_commands": "int",
+      "unix_paths": "int",
+      "urls": "int",
+      "windows_paths": "int"
+    },
+    "indicators": {
+      "domains": [
+        "str"
+      ],
+      "ips": [],
+      "powershell_commands": [],
+      "registry_keys": [],
+      "shell_commands": [],
+      "unix_paths": [],
+      "urls": [
+        "str"
+      ],
+      "windows_paths": [
+        "str"
+      ]
+    },
+    "preview": [
+      "str"
+    ],
+    "truncated": "bool",
+    "unique_count": "int",
+    "utf16_count": "int"
+  },
+  "tool": {
+    "execution": "str",
+    "mode": "str",
+    "name": "str",
+    "network": "str",
+    "version": "str"
+  }
+}
